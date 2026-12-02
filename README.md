@@ -14,14 +14,13 @@ InnoMediation 自定义 Adapter（预编译），对接 **YoAdCore**（后台 `s
 platform :ios, '13.0'
 use_frameworks!
 
-pod 'YoAdCore', '2.6.0.0'
 pod 'InnoMediationYoyoAdapter',
   :git => 'https://github.com/FlowXGroup/InnoMediationYoyoAdapter.git',
   :tag => '2.6.0.0.0001'
 ```
 
 - **InnoMediationSDK `4.1.1.05192`（或兼容版本）**：由宿主 App **手动链入**（本 Pod 不包含聚合 SDK）
-- **YoAdCore / Yoyo Adapter**：由 CocoaPods 拉取
+- **YoAdCore**：由本 Adapter Pod 依赖自动拉取，不必再单独 `pod 'YoAdCore'`
 
 ## 仓库内容
 

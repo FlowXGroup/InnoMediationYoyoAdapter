@@ -14,6 +14,7 @@ Pod::Spec.new do |s|
   s.static_framework = true
 
   # 预编译产物；宿主自行手动链入 InnoMediationSDK
+  # YoAdCore 由本 Pod 依赖拉取，宿主不必再单独 pod 'YoAdCore'
   s.vendored_frameworks = 'dist/InnoMediationYoAdAdapter.xcframework'
   s.dependency 'YoAdCore', '2.6.0.0'
 
