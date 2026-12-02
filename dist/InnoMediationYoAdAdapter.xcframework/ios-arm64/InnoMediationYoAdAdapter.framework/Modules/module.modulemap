@@ -1,0 +1,6 @@
+framework module InnoMediationYoAdAdapter {
+  umbrella header "InnoMediationYoAdAdapter.h"
+  export *
+
+  module * { export * }
+}
